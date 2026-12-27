@@ -67,7 +67,8 @@ The project contains five dashboard pages. Each page focuses on a different aspe
 
 **Screenshot:**
 
-<img width="1200" height="742" alt="Dashboard 1" src="https://github.com/user-attachments/assets/e2d0050d-3c0f-4ae3-842f-f00f2429506b" />
+<img width="1200" height="742" alt="Dashboard 1" src="https://github.com/user-attachments/assets/f0ca64ce-8f9f-4636-bcbd-2c1430bc3940" />
+
 
 
 ### 2. Late Delivery and Risk Analysis
@@ -81,7 +82,8 @@ The project contains five dashboard pages. Each page focuses on a different aspe
 
 **Screenshot:**
 
-<img width="1197" height="746" alt="Dashboard 2" src="https://github.com/user-attachments/assets/6e461fb3-0c7d-4736-bb0c-d885795fae64" />
+<img width="1200" height="742" alt="Dashboard 2" src="https://github.com/user-attachments/assets/768d301f-df61-437b-ad23-d806794297d1" />
+
 
 
 ### 3. Shipping and Logistics Analysis
@@ -94,7 +96,8 @@ The project contains five dashboard pages. Each page focuses on a different aspe
 - **Analysis:** Compares shipping duration across shipping modes and markets and highlights differences between actual and scheduled shipping days.
 
 **Screenshot:**
-<img width="1193" height="737" alt="Dashboard 3" src="https://github.com/user-attachments/assets/aca0592c-7032-4ce8-8f5c-4dcb6b030e9b" />
+<img width="1197" height="737" alt="Dashboard 3" src="https://github.com/user-attachments/assets/ae97666a-5028-4fb8-9172-b3a0834c14cd" />
+
 
 
 ### 4. Geographical and Customer Analysis
@@ -107,7 +110,9 @@ The project contains five dashboard pages. Each page focuses on a different aspe
 - **Analysis:** Identifies leading customer segments, countries, and geographical regions based on order volume.
 
 **Screenshot:**
-<img width="1201" height="738" alt="Dashboard 4" src="https://github.com/user-attachments/assets/b10e07a4-a867-44bf-8b04-8da2423ac0fa" />
+
+<img width="1202" height="741" alt="Dashboard 4" src="https://github.com/user-attachments/assets/2e374f28-203c-48e0-985b-b7110f7bb4bf" />
+
 
 
 ### 5. Product and Order Analysis
@@ -121,7 +126,8 @@ The project contains five dashboard pages. Each page focuses on a different aspe
 
 **Screenshot:**
 
-<img width="1202" height="737" alt="Dashboard 5" src="https://github.com/user-attachments/assets/934e5e52-e900-43e1-bb4f-00a047c6b0a8" />
+<img width="1201" height="742" alt="Dashboard 5" src="https://github.com/user-attachments/assets/bee95338-0e44-4ff7-bbab-f64db88b4313" />
+
 
 ## Repository Structure
 
