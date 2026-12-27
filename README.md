@@ -67,7 +67,7 @@ The project contains five dashboard pages. Each page focuses on a different aspe
 
 **Screenshot:**
 
-<img width="1200" height="742" alt="Dashboard 1" src="https://github.com/user-attachments/assets/f0ca64ce-8f9f-4636-bcbd-2c1430bc3940" />
+<img width="1197" height="735" alt="Dashboard 1" src="https://github.com/user-attachments/assets/66a0ae05-2fee-44b9-a3e6-6bc88966aca5" />
 
 
 
@@ -82,7 +82,8 @@ The project contains five dashboard pages. Each page focuses on a different aspe
 
 **Screenshot:**
 
-<img width="1200" height="742" alt="Dashboard 2" src="https://github.com/user-attachments/assets/768d301f-df61-437b-ad23-d806794297d1" />
+<img width="1196" height="740" alt="Dashboard 2" src="https://github.com/user-attachments/assets/5b69d1fc-8803-4cd1-88e7-703f0205bb23" />
+
 
 
 
@@ -96,7 +97,9 @@ The project contains five dashboard pages. Each page focuses on a different aspe
 - **Analysis:** Compares shipping duration across shipping modes and markets and highlights differences between actual and scheduled shipping days.
 
 **Screenshot:**
-<img width="1197" height="737" alt="Dashboard 3" src="https://github.com/user-attachments/assets/ae97666a-5028-4fb8-9172-b3a0834c14cd" />
+
+<img width="1198" height="742" alt="Dashboard 3" src="https://github.com/user-attachments/assets/b8490766-45dc-45a5-882b-ee6708a9b005" />
+
 
 
 
@@ -111,7 +114,8 @@ The project contains five dashboard pages. Each page focuses on a different aspe
 
 **Screenshot:**
 
-<img width="1202" height="741" alt="Dashboard 4" src="https://github.com/user-attachments/assets/2e374f28-203c-48e0-985b-b7110f7bb4bf" />
+<img width="1193" height="736" alt="Dashboard 4" src="https://github.com/user-attachments/assets/1ae0ed99-272f-458b-a65f-4b0cab9cd764" />
+
 
 
 
@@ -126,7 +130,8 @@ The project contains five dashboard pages. Each page focuses on a different aspe
 
 **Screenshot:**
 
-<img width="1201" height="742" alt="Dashboard 5" src="https://github.com/user-attachments/assets/bee95338-0e44-4ff7-bbab-f64db88b4313" />
+<img width="1192" height="742" alt="Dashboard 5" src="https://github.com/user-attachments/assets/c28731fb-f537-40fb-90eb-b8d79b0d8d03" />
+
 
 
 ## Repository Structure
